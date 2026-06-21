@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">单词记忆本</string>
+    <string name="home">首页</string>
+    <string name="word_list">单词列表</string>
+    <string name="add_word">添加单词</string>
+    <string name="review">复习</string>
+    <string name="statistics">统计</string>
+    <string name="word_english">英文</string>
+    <string name="word_chinese">中文</string>
+    <string name="word_phonetic">音标</string>
+    <string name="word_example">例句</string>
+    <string name="word_category">分类</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="search">搜索</string>
+    <string name="today_review_count">今日待复习</string>
+    <string name="total_words">单词总数</string>
+    <string name="mastered_words">已掌握</string>
+    <string name="review_streak">连续打卡</string>
+    <string name="empty_word_list">暂无单词，点击右下角添加</string>
+    <string name="empty_review">今日复习已完成，太棒了！</string>
+    <string name="confirm_delete">确认删除此单词？</string>
+    <string name="know_it">认识</string>
+    <string name="not_know">不认识</string>
+    <string name="show_hint">显示提示</string>
+</resources>
